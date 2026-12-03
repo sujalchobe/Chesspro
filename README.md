@@ -77,4 +77,11 @@ The app's onboarding screen credits: A.C.A.S, Stockfish, Fairy-Stockfish and Che
 
 ## Provenance
 
-Exported from Google AI Studio ([app 35edfca8-273b-49e5-a830-194a07cc6c9e](https://ai.studio/apps/35edfca8-273b-49e5-a830-194a07cc6c9e)). `metadata.json`, `.aistudio/` and `public/assets/aistudio/` are the builder's own export artifacts. If you have already published the app, you can [request an upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in the Google Play Console.
+Built in Google AI Studio and exported twice. The code is identical in both exports; they differ only in `applicationId`, `metadata.json` and which images were included.
+
+| Export | AI Studio app | What it contributed |
+| --- | --- | --- |
+| A.C.A.S Mobile (3:10 AM) | [c0fad1a4-bc1b-4e2a-ad03-8ffa433e8980](https://ai.studio/apps/c0fad1a4-bc1b-4e2a-ad03-8ffa433e8980) | The complete image set, including the six bot and coach avatars |
+| Remix NeuralChess Pro (6:54 PM) | [35edfca8-273b-49e5-a830-194a07cc6c9e](https://ai.studio/apps/35edfca8-273b-49e5-a830-194a07cc6c9e) | Everything else; `applicationId` and `metadata.json` come from this one |
+
+`metadata.json`, `.aistudio/` and `public/assets/aistudio/` are the builder's own export artifacts. If you have already published the app, you can [request an upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in the Google Play Console.
