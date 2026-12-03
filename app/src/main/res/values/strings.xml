@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">A.C.A.S Mobile</string>
+    <string name="app_subtitle">Advanced Chess Assistance System</string>
+    <string name="onboarding_title">Fair Play &amp; Open-Source Briefing</string>
+    <string name="onboarding_fair_play_notice">Live assistance, move arrows, and spoken coaching are intended strictly for bot sparring, unrated practice, private study, and offline analysis. Using engine assistance in rated online matches violates platform Fair Play policies.</string>
+    <string name="onboarding_licenses_notice">Open-Source Attribution: A.C.A.S, Stockfish, Fairy-Stockfish &amp; ChessgroundX (GPL-3.0); LiteRT-LM &amp; Sherpa-ONNX (Apache-2.0); LiquidAI LFM3-1.7B (LFM Open License v1.0); Maia-Chess (MIT).</string>
+    <string name="onboarding_confirm_checkbox">I acknowledge the open-source licenses and will use live assistance only for bots, unrated practice, and offline study.</string>
+    <string name="onboarding_enter_arena">Enter A.C.A.S Arena</string>
+    <string name="tab_live_arena">Live</string>
+    <string name="tab_analysis_studio">Board</string>
+    <string name="tab_engines_models">Engines</string>
+    <string name="tab_acas_tools">Tools</string>
+    <string name="ghost_mode_label">Ghost Mode</string>
+    <string name="floating_hud_label">Floating HUD</string>
+    <string name="overlay_notification_title">A.C.A.S Tactical HUD Active</string>
+    <string name="overlay_notification_text">Isolated chess engine &amp; LFM3 tactical coach running locally.</string>
+</resources>
